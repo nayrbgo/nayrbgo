@@ -32,35 +32,83 @@ That may be the point.
 
 ---
 
-## 🐢 Current obsession: TurtleBlock AI
+# 🛋️ Before the website, there was the salon
+
+**SALONITIES did not begin online.**
+
+It began in an actual salon: a physical room where **Commander and Chief** — Bryan and Ryan — invited people into a deliberately time-limited experiment in making things all at once.
+
+Music. Words. Drawings. Performances. Collage. Conversation. Whatever else happened before somebody decided it needed a category.
+
+The idea was a contemporary salon made strange enough to remain alive.
+
+**Salon + oddities = SALONITIES.**
+
+The point was not documentation. The point was the event itself.
+
+Then the house was sold.
+
+The room disappeared.
+
+And the experiment mutated.
+
+Instead of making something that would vanish when the evening ended, we became increasingly interested in the opposite problem:
+
+> **How do you keep the odd salon alive forever without embalming it by explaining it?**
+
+That is where the digital archaeology begins.
+
+---
+
+## 🕰️ SALONITIES on the early web
+
+The Wayback Machine has preserved **salonities.net as far back as November 28, 2001**.
+
+By 2004 the site had already become a small civilization of its own: discussion boards, music, photo galleries, reviews, surveys, user accounts, a Sloafers List, and pages with names such as:
+
+`Sloafs from around the can` · `Chief's Chickens` · `Ancient Stories` · `When Life Imitates Art` · `Learn to Play` · `Excerpts from this crazy life` · `The Truth As We See It` · `Jews and Blues`
+
+One page described the archive as:
+
+> **“the collected archival works of SALONITIESloafers.”**
+
+Which means the archival impulse was already part of the project before most of the things now being archived had even happened.
+
+And yes, the 2004 site also contained a sidebar poll titled **“Where in the world is Carmen SanDiego?”** with answer choices including *Inside a tofu factory* and several options that probably should not be reproduced in a professional biography.
+
+Perfect.
 
 <p align="center">
-  <a href="https://github.com/turtleblockai/platform">
-    <img src="https://raw.githubusercontent.com/turtleblockai/platform/main/docs/assets/turtleblock-workbench.svg" width="100%" alt="The TurtleBlock AI workbench" />
-  </a>
+  <a href="https://web.archive.org/web/*/http://salonities.net/"><strong>🕰️ Wander through the surviving salonities.net captures</strong></a>
 </p>
 
-**TurtleBlock AI** is an experiment in constructivist AI: agents for building, exploring, arguing with, and revising computational worlds.
+---
 
-The question underneath it is less *“what can AI generate for a learner?”* and more:
+## 👑 Commander + Chief + the republic of SLOAF
 
-> **What can a human and a machine construct together that neither had fully specified before they began?**
+By the late 2000s, the site had accumulated recurring characters, titles, private mythology, public nonsense, and its own pseudo-institutions.
 
-That work grows from a longer research trail through **Critical Techno Constructivism, constructionism, Minecraft learning environments, Purposeful Play, STEAMHAMLET, and Co-active Emergence**.
+Among them:
 
-<p align="center">
-  <a href="https://turtleblockai.com"><strong>turtleblockai.com</strong></a> ·
-  <a href="https://github.com/turtleblockai/platform">source + research workbench</a> ·
-  <a href="https://turtleblockai.com/build/">build in public</a>
-</p>
+```text
+COMMANDER
+CHIEF
+NICK SLOAF FOR PRESIDENT
+ELVIS / ORWELL 2008
+SALONITIESloafers
+```
+
+No further explanation appears advisable.
+
+The important thing is that these were not usernames invented after social media arrived. They were already part of an ongoing collaborative art-world with its own language, jokes, artifacts, songs, recurring characters, and rules nobody bothered to write down.
 
 ---
 
 ## 📼 The SLOAF drawer
 
-Long before the current AI work had a turtle, there was **SALONITIES** and there was **SLOAF**.
+**SLOAF** is one of those words that works better when encountered than defined.
 
-SLOAF is best encountered rather than over-explained. On the surviving recordings it behaves something like found media, memory, collage, experiment, artifact, joke, composition, and archival debris that has achieved agency.
+It has behaved at various times like a person, a state, a recording, a method, an object, a joke, a container for archival debris, and a perfectly adequate explanation for why any of this exists.
 
 <p align="center">
   <a href="https://salonities.bandcamp.com/album/diggin-on-a-sloaf">
@@ -76,13 +124,35 @@ SLOAF is best encountered rather than over-explained. On the surviving recording
   <em>Diggin' on a SLOAF</em> (2017) · <em>Early Draft — PeaceNix PeaceMix</em> (2021)
 </p>
 
-The surviving SALONITIES discography contains answering-machine archaeology, experimental audio, Venice, dirty lowdown, PeaceNix, SLOAFs, and other materials historians may sensibly choose to ignore.
+The surviving SALONITIES Bandcamp releases include answering-machine archaeology, experimental audio, Venice, dirty lowdown, PeaceNix, SLOAFs, family recordings, found speech, and things rescued because somebody had the poor judgment to save the tape.
 
 **Six releases survived the dig:** *Diggin' on a SLOAF*, *I am riding my bike*, *A Night In Venice California*, *D I R T Y L O W D O W N*, *PeaceNix PeaceMix*, and *Early Draft — PeaceNix PeaceMix*.
 
 <p align="center">
   <a href="https://salonities.bandcamp.com">🎧 enter SALONITIES</a>
 </p>
+
+---
+
+## ☎️ The Mind of SLOAF
+
+At some point the archive became a telephone number.
+
+**1-888-375-MIND**
+
+The project was simple enough: call the Mind of SLOAF and disappear into a phone system of poems, music, voices, fragments, and apparently unlimited opportunities to remain on hold.
+
+A visitor could encounter the work without being told what it was supposed to mean.
+
+That principle is still important:
+
+> **Leave enough structure for somebody to enter. Leave enough unexplained for somebody to discover.**
+
+The phone project is dormant now, like much of SALONITIES.
+
+Dormant is not dead.
+
+We have the files.
 
 ---
 
@@ -123,7 +193,29 @@ Old `nayrbgo` traces also turn up in **Muppet collecting forums**, **MakeCode Ar
   </a>
 </p>
 
-<p align="center"><code>Dial 1-833-375-MIND for more information.</code></p>
+---
+
+# 🐢 Current obsession: TurtleBlock AI
+
+<p align="center">
+  <a href="https://github.com/turtleblockai/platform">
+    <img src="https://raw.githubusercontent.com/turtleblockai/platform/main/docs/assets/turtleblock-workbench.svg" width="100%" alt="The TurtleBlock AI workbench" />
+  </a>
+</p>
+
+**TurtleBlock AI** is an experiment in constructivist AI: agents for building, exploring, arguing with, and revising computational worlds.
+
+The question underneath it is less *“what can AI generate for a learner?”* and more:
+
+> **What can a human and a machine construct together that neither had fully specified before they began?**
+
+That work grows from a longer research trail through **Critical Techno Constructivism, constructionism, Minecraft learning environments, Purposeful Play, STEAMHAMLET, and Co-active Emergence**.
+
+<p align="center">
+  <a href="https://turtleblockai.com"><strong>turtleblockai.com</strong></a> ·
+  <a href="https://github.com/turtleblockai/platform">source + research workbench</a> ·
+  <a href="https://turtleblockai.com/build/">build in public</a>
+</p>
 
 ---
 
@@ -192,15 +284,23 @@ A computer is most interesting when it is not merely delivering an answer, but g
 
 ---
 
-## 🕳️ One tunnel is still open: salonities.net
+## ♻️ Rebuild number 100-ish
 
-The original **salonities.net** has mostly slipped off the live web. The archaeological work is not finished.
+SALONITIES has repeatedly disappeared, reappeared, been rebuilt, become dormant, mutated into recordings, phone systems, archives, jokes, and other containers.
 
-<p align="center">
-  <a href="https://web.archive.org/web/*/http://salonities.net/"><strong>🕰️ Try salonities.net in the Wayback Machine</strong></a>
-</p>
+That is not an unfortunate history of failed websites.
 
-If an old drawing, SLOAF, page fragment, recording, or inexplicable navigation graphic turns up there, it has probably earned a place in this cabinet.
+It may actually be the form.
+
+The physical salon was temporary.
+The website changed constantly.
+The phone line went dormant.
+The archive survived.
+Commander and Chief kept making things.
+
+Sooner or later there will probably be another Salonities rebuild.
+
+The modern salon was never supposed to be a finished room.
 
 ---
 
@@ -211,5 +311,5 @@ If an old drawing, SLOAF, page fragment, recording, or inexplicable navigation g
 </p>
 
 <p align="center">
-  🐢 🧱 📼 🎭 🧸 🧠 🔧
+  🐢 🧱 📼 🎭 🛋️ 🧸 🧠 🔧 ☎️
 </p>
