@@ -18,6 +18,16 @@
 
 ---
 
+## 📣 Now
+
+*Last updated 2026-12-10*
+
+- 🐢 **TurtleBlock AI** is being built in public at [turtleblockai.com/build](https://turtleblockai.com/build/).
+- 🐟 **MonsterKeeper FFF**, the Freshwater Fish Finder, is getting set free: the code is headed here as a free, open source repo.
+- 📚 *Could Minecraft Be a School?* (Springer, 2021) is still the long answer to a short question.
+
+---
+
 ## I make things. I keep things. Eventually they become other things. 🧰
 
 For a long time I have been wandering between **literature, teaching, programming, old toys, found recordings, games, virtual worlds, music, critical theory, and whatever machine happens to be interesting that week**.
@@ -28,7 +38,7 @@ That may be the point.
 
 > **“I like to keep everything. Eventually I get around to using what I keep.”**
 >
-> — *Diggin' on a SLOAF*, 2017
+> *Diggin' on a SLOAF*, 2017
 
 ---
 
@@ -36,7 +46,7 @@ That may be the point.
 
 **SALONITIES did not begin online.**
 
-It began in an actual salon: a physical room where **Commander and Chief** — Bryan and Ryan — invited people into a deliberately time-limited experiment in making things all at once.
+It began in an actual salon: a physical room where **Commander and Chief** (Bryan and Ryan) invited people into a deliberately time-limited experiment in making things all at once.
 
 Music. Words. Drawings. Performances. Collage. Conversation. Whatever else happened before somebody decided it needed a category.
 
@@ -121,12 +131,12 @@ It has behaved at various times like a person, a state, a recording, a method, a
 </p>
 
 <p align="center">
-  <em>Diggin' on a SLOAF</em> (2017) · <em>Early Draft — PeaceNix PeaceMix</em> (2021)
+  <em>Diggin' on a SLOAF</em> (2017) · <em>Early Draft: PeaceNix PeaceMix</em> (2021)
 </p>
 
 The surviving SALONITIES Bandcamp releases include answering-machine archaeology, experimental audio, Venice, dirty lowdown, PeaceNix, SLOAFs, family recordings, found speech, and things rescued because somebody had the poor judgment to save the tape.
 
-**Six releases survived the dig:** *Diggin' on a SLOAF*, *I am riding my bike*, *A Night In Venice California*, *D I R T Y L O W D O W N*, *PeaceNix PeaceMix*, and *Early Draft — PeaceNix PeaceMix*.
+**Six releases survived the dig:** *Diggin' on a SLOAF*, *I am riding my bike*, *A Night In Venice California*, *D I R T Y L O W D O W N*, *PeaceNix PeaceMix*, and *Early Draft: PeaceNix PeaceMix*.
 
 <p align="center">
   <a href="https://salonities.bandcamp.com">🎧 enter SALONITIES</a>
@@ -244,7 +254,7 @@ In 2025 I gave a name to another piece of the puzzle: **Co-active Emergence**, a
 Minecraft became another object-to-think-with: not simply a game used *for* school, but a place where teachers and students might enter a shared sandbox and build the inquiry itself.
 
 <p align="center">
-  <a href="https://education.minecraft.net/en-us/blog/purposeful-play">⛏️ Purposeful Play — Educating with Minecraft</a>
+  <a href="https://education.minecraft.net/en-us/blog/purposeful-play">⛏️ Purposeful Play: Educating with Minecraft</a>
 </p>
 
 ---
@@ -258,7 +268,8 @@ A few public fossils still live here on GitHub:
 | 🐢 [`turtleblockai/platform`](https://github.com/turtleblockai/platform) | the current constructivist AI research + development workbench |
 | 🎭 [`steamhamlet`](https://github.com/nayrbgo/steamhamlet) | an older public marker from the STEAMHAMLET experiment |
 | 👾 [`afterme`](https://github.com/nayrbgo/afterme) | MakeCode Arcade-era tinkering |
-| 🃏 [`card-pack-shop`](https://github.com/nayrbgo/card-pack-shop) | because apparently ripping open imaginary card packs also needed software |
+| 🔥 [`charizards-great-escape`](https://github.com/nayrbgo/charizards-great-escape) | a MakeCode game starring a Charizard on the run |
+| 🃏 [`card-pack-shop`](https://github.com/nayrbgo/card-pack-shop) | because apparently ripping open imaginary card packs also needed software ([play it](https://nayrbgo.github.io/card-pack-shop/)) |
 
 The old MakeCode questions are still a fairly accurate development methodology:
 
