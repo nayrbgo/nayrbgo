@@ -27,6 +27,8 @@
 - 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
 - 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
 
+  The Hound flies a small team of falcons. Each one works on its own branch, the Hound reviews what comes back, and I decide what goes out. George (Gemini) takes jobs the Hound files for him and reviews code. Clive (Claude) takes small, bounded coding jobs and long-form editing. Chad (ChatGPT) is the main coder. He works by email and in his own repo, and he scans public Civic Tracker filings.
+
 <!-- now:start -->
 - 🚪 `2026-12-11` [Show-and-tell Friday on the STEAMHAMLET Discord: doorways, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1580993141551534335)
 - 🐕 `2026-12-10` [The Handoff, a field note on where my drafts stop and the Hound takes over](https://x.com/nayrbgo/status/2130948573433057587)
