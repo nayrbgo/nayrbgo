@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://civictrackerapp.com">🏛️ Civic Tracker</a> ·
+  <a href="https://hark.com">🐕 Hark</a> ·
   <a href="https://turtleblockai.com">🐢 TurtleBlock AI</a> ·
   <a href="https://steamhamlet.com">🎭 STEAMHAMLET</a> ·
   <a href="https://salonities.bandcamp.com">📼 SALONITIES</a> ·
@@ -20,8 +22,10 @@
 
 ## 📣 Now
 
-*Last updated 2026-12-10*
+*Last updated 2026-12-12*
 
+- 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
+- 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
 - 🐢 **TurtleBlock AI** is being built in public at [turtleblockai.com/build](https://turtleblockai.com/build/).
 - 🐟 **MonsterKeeper FFF**, the Freshwater Fish Finder, is getting set free: the code is headed here as a free, open source repo.
 - 📚 *Could Minecraft Be a School?* (Springer, 2021) is still the long answer to a short question.
