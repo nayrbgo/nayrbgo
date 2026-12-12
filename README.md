@@ -26,9 +26,16 @@
 
 - 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
 - 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
-- 🐢 **TurtleBlock AI** is being built in public at [turtleblockai.com/build](https://turtleblockai.com/build/).
-- 🐟 **MonsterKeeper FFF**, the Freshwater Fish Finder, is getting set free: the code is headed here as a free, open source repo.
-- 📚 *Could Minecraft Be a School?* (Springer, 2021) is still the long answer to a short question.
+
+<!-- now:start -->
+- 🚪 `2026-12-11` [Show-and-tell Friday on the STEAMHAMLET Discord: doorways, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1580993141551534335)
+- 🐕 `2026-12-10` [The Handoff, a field note on where my drafts stop and the Hound takes over](https://x.com/nayrbgo/status/2130948573433057587)
+- ⛏️ `2026-12-10` [Could Minecraft Be a School? Five years on, my answer is still "sort of, on a good day"](https://www.linkedin.com/feed/update/urn:li:activity:7536837693356572672/)
+- 🏛️ `2026-12-10` [Civic Tracker is open in 51 of 89 LA County cities, with every city named](https://www.linkedin.com/feed/update/urn:li:activity:7537055571208749056/)
+- 🏛️ `2026-12-09` [Civic Tracker reached 46 places: Lomita, Walnut, Alhambra, and San Fernando went live](https://www.linkedin.com/feed/update/urn:li:activity:7536488110134734848/)
+<!-- now:end -->
+
+*Older items roll down to the 🗂️ Field log at the bottom.*
 
 ---
 
@@ -328,3 +335,24 @@ The modern salon was never supposed to be a finished room.
 <p align="center">
   🐢 🧱 📼 🎭 🛋️ 🧸 🧠 🔧 ☎️
 </p>
+
+---
+
+## 🗂️ Field log
+
+Everything that has rolled off Now, newest first. Nothing gets thrown out; eventually it becomes something else.
+
+<!-- log:start -->
+### December 2026
+
+- 🐕 `2026-12-09` [Two new Commander and the Hound cards: the handoff wall, and the Shortcut that came first](https://bryansanders.com/hark-field-notes/)
+- 🎮 `2026-12-09` [RE/PLAY Bracket Snack Attack from RE/EDUCATION](https://www.linkedin.com/feed/update/urn:li:share:7536643194319593472/)
+- 🐕 `2026-12-08` [Hound challenge on the STEAMHAMLET Discord: build a doorway that tells a story before anyone walks through it](https://discord.com/channels/744311189713977374/744311189713977377/1580100270694858803)
+- 🏛️ `2026-12-08` [LA County certified the November 3 election, and Civic Tracker covered 42 places under one set of rules](https://www.linkedin.com/feed/update/urn:li:activity:7536307964207357954/)
+
+### Earlier
+
+- 🐢 **TurtleBlock AI** is being built in public at [turtleblockai.com/build](https://turtleblockai.com/build/).
+- 🐟 **MonsterKeeper FFF**, the Freshwater Fish Finder, is getting set free: the code is headed here as a free, open source repo.
+- 📚 *Could Minecraft Be a School?* (Springer, 2021) is still the long answer to a short question.
+<!-- log:end -->
