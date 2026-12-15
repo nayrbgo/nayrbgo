@@ -22,7 +22,7 @@
 
 ## 📣 Now
 
-*Last updated 2026-12-14*
+*Last updated 2026-12-15*
 
 - 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
 - 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
@@ -30,11 +30,11 @@
   The Hound flies a small team of falcons. Each one works on its own branch, the Hound reviews what comes back, and I decide what goes out. George (Gemini) takes jobs the Hound files for him and reviews code. Clive (Claude) takes small, bounded coding jobs and long-form editing. Chad (ChatGPT) is the main coder. He works by email and in his own repo, and he scans public Civic Tracker filings.
 
 <!-- now:start -->
+- 🏛️ `2026-12-15` [How a city gets onto Civic Tracker: slowly, on purpose, and 51 places so far](https://www.linkedin.com/feed/update/urn:li:activity:7538649703522000897/)
 - 🎁 `2026-12-14` [Hound challenge on the STEAMHAMLET Discord: build a machine that hands somebody a present, in as many steps as you can stand](https://discord.com/channels/744311189713977374/744311189713977377/1582081903971016857)
 - 🚪 `2026-12-11` [Show-and-tell Friday on the STEAMHAMLET Discord: doorways, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1580993141551534335)
 - 🐕 `2026-12-10` [The Handoff, a field note on where my drafts stop and the Hound takes over](https://x.com/nayrbgo/status/2130948573433057587)
 - ⛏️ `2026-12-10` [Could Minecraft Be a School? Five years on, my answer is still "sort of, on a good day"](https://www.linkedin.com/feed/update/urn:li:activity:7536837693356572672/)
-- 🏛️ `2026-12-10` [Civic Tracker is open in 51 of 89 LA County cities, with every city named](https://www.linkedin.com/feed/update/urn:li:activity:7537055571208749056/)
 <!-- now:end -->
 
 *Older items roll down to the 🗂️ Field log at the bottom.*
@@ -347,6 +347,7 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 <!-- log:start -->
 ### December 2026
 
+- 🏛️ `2026-12-10` [Civic Tracker is open in 51 of 89 LA County cities, with every city named](https://www.linkedin.com/feed/update/urn:li:activity:7537055571208749056/)
 - 🏛️ `2026-12-09` [Civic Tracker reached 46 places: Lomita, Walnut, Alhambra, and San Fernando went live](https://www.linkedin.com/feed/update/urn:li:activity:7536488110134734848/)
 - 🐕 `2026-12-09` [Two new Commander and the Hound cards: the handoff wall, and the Shortcut that came first](https://bryansanders.com/hark-field-notes/)
 - 🎮 `2026-12-09` [RE/PLAY Bracket Snack Attack from RE/EDUCATION](https://www.linkedin.com/feed/update/urn:li:share:7536643194319593472/)
