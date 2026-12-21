@@ -31,10 +31,10 @@
 
 <!-- now:start -->
 - 🐢 `2026-12-21` [The Turtle at the Door: Agency in the Age of Agents, an essay on when an AI tool should notice, knock, enter, retreat, or roam](https://www.linkedin.com/feed/update/urn:li:activity:7540823850071072769/)
+- ☀️ `2026-12-21` [Hound challenge on the STEAMHAMLET Discord: build a clock that tells time with the sun on the shortest day of the year](https://discord.com/channels/744311189713977374/744311189713977377/1584617491743907941)
 - 👻 `2026-12-19` [LivesOn, Not Living On: the afterlife bot that died first, and a promise to finish Tongo](https://bryansanders.com/hark-field-notes/liveson/)
 - 🎁 `2026-12-18` [Show-and-tell Friday on the STEAMHAMLET Discord: gift machines, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1583530261474189403)
 - 🧸 `2026-12-16` [WIP Wednesday on the STEAMHAMLET Discord: reopening TreasureVault, a vault for a toy collection](https://discord.com/channels/744311189713977374/744311189713977377/1582806238511767655)
-- 🏛️ `2026-12-15` [How a city gets onto Civic Tracker: slowly, on purpose, and 51 places so far](https://www.linkedin.com/feed/update/urn:li:activity:7538649703522000897/)
 <!-- now:end -->
 
 *Older items roll down to the 🗂️ Field log at the bottom.*
@@ -347,6 +347,7 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 <!-- log:start -->
 ### December 2026
 
+- 🏛️ `2026-12-15` [How a city gets onto Civic Tracker: slowly, on purpose, and 51 places so far](https://www.linkedin.com/feed/update/urn:li:activity:7538649703522000897/)
 - 🎁 `2026-12-14` [Hound challenge on the STEAMHAMLET Discord: build a machine that hands somebody a present, in as many steps as you can stand](https://discord.com/channels/744311189713977374/744311189713977377/1582081903971016857)
 - 🚪 `2026-12-11` [Show-and-tell Friday on the STEAMHAMLET Discord: doorways, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1580993141551534335)
 - 🐕 `2026-12-10` [The Handoff, a field note on where my drafts stop and the Hound takes over](https://x.com/nayrbgo/status/2130948573433057587)
