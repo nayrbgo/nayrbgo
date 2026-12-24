@@ -22,7 +22,7 @@
 
 ## 📣 Now
 
-*Last updated 2026-12-23*
+*Last updated 2026-12-24*
 
 - 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
 - 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
@@ -30,11 +30,11 @@
   The Hound flies a small team of falcons. Each one works on its own branch, the Hound reviews what comes back, and I decide what goes out. George (Gemini) takes jobs the Hound files for him and reviews code. Clive (Claude) takes small, bounded coding jobs and long-form editing. Chad (ChatGPT) is the main coder. He works by email and in his own repo, and he scans public Civic Tracker filings.
 
 <!-- now:start -->
+- 🐢 `2026-12-24` [Building in public: teaching the Turtle to listen, with plain English drafts a student sees side by side and approves before they run](https://www.linkedin.com/feed/update/urn:li:activity:7541911131729313793/)
 - 🐢 `2026-12-23` [WIP Wednesday: the Turtle is getting Discovery Quests, starting with finding your own 0,0,0 and a REPEAT 20 circle](https://discord.com/channels/744311189713977374/744311189713977377/1585342604919443577)
 - 🗺️ `2026-12-22` [Civic Tracker now covers 52 places in LA County: 51 cities and the county, with Monterey Park the newest](https://www.linkedin.com/feed/update/urn:li:share:7541186205330149376/)
 - 🐢 `2026-12-21` [The Turtle at the Door: Agency in the Age of Agents, an essay on when an AI tool should notice, knock, enter, retreat, or roam](https://www.linkedin.com/feed/update/urn:li:activity:7540823850071072769/)
 - ☀️ `2026-12-21` [Hound challenge on the STEAMHAMLET Discord: build a clock that tells time with the sun on the shortest day of the year](https://discord.com/channels/744311189713977374/744311189713977377/1584617491743907941)
-- 👻 `2026-12-19` [LivesOn, Not Living On: the afterlife bot that died first, and a promise to finish Tongo](https://bryansanders.com/hark-field-notes/liveson/)
 <!-- now:end -->
 
 *Older items roll down to the 🗂️ Field log at the bottom.*
@@ -347,6 +347,7 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 <!-- log:start -->
 ### December 2026
 
+- 👻 `2026-12-19` [LivesOn, Not Living On: the afterlife bot that died first, and a promise to finish Tongo](https://bryansanders.com/hark-field-notes/liveson/)
 - 🎁 `2026-12-18` [Show-and-tell Friday on the STEAMHAMLET Discord: gift machines, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1583530261474189403)
 - 🧸 `2026-12-16` [WIP Wednesday on the STEAMHAMLET Discord: reopening TreasureVault, a vault for a toy collection](https://discord.com/channels/744311189713977374/744311189713977377/1582806238511767655)
 - 🏛️ `2026-12-15` [How a city gets onto Civic Tracker: slowly, on purpose, and 51 places so far](https://www.linkedin.com/feed/update/urn:li:activity:7538649703522000897/)
