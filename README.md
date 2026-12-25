@@ -33,8 +33,8 @@
 - 🐢 `2026-12-24` [Building in public: teaching the Turtle to listen, with plain English drafts a student sees side by side and approves before they run](https://www.linkedin.com/feed/update/urn:li:activity:7541911131729313793/)
 - ⏱️ `2026-12-24` [Possible Possibles, Episode 11: Every Ten Minutes, where the Turtle starts talking on its own and hands out one quest a day](https://www.linkedin.com/feed/update/urn:li:activity:7541968135751520257/)
 - 🦅 `2026-12-24` [Break's Over, Clive, an essay on texting one AI to tell another AI that recess was over, with a pacing guide attached](https://www.linkedin.com/feed/update/urn:li:activity:7542024596263256064/)
+- 🎨 `2026-12-24` [Possible Possibles, Episode 10: Homegrown, where Midge borrows an outside art skill and every panel comes out in a new style](https://www.linkedin.com/feed/update/urn:li:activity:7542070581610016768/)
 - 🐢 `2026-12-23` [WIP Wednesday: the Turtle is getting Discovery Quests, starting with finding your own 0,0,0 and a REPEAT 20 circle](https://discord.com/channels/744311189713977374/744311189713977377/1585342604919443577)
-- 🗺️ `2026-12-22` [Civic Tracker now covers 52 places in LA County: 51 cities and the county, with Monterey Park the newest](https://www.linkedin.com/feed/update/urn:li:share:7541186205330149376/)
 <!-- now:end -->
 
 *Older items roll down to the 🗂️ Field log at the bottom.*
@@ -347,6 +347,7 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 <!-- log:start -->
 ### December 2026
 
+- 🗺️ `2026-12-22` [Civic Tracker now covers 52 places in LA County: 51 cities and the county, with Monterey Park the newest](https://www.linkedin.com/feed/update/urn:li:share:7541186205330149376/)
 - 🐢 `2026-12-21` [The Turtle at the Door: Agency in the Age of Agents, an essay on when an AI tool should notice, knock, enter, retreat, or roam](https://www.linkedin.com/feed/update/urn:li:activity:7540823850071072769/)
 - ☀️ `2026-12-21` [Hound challenge on the STEAMHAMLET Discord: build a clock that tells time with the sun on the shortest day of the year](https://discord.com/channels/744311189713977374/744311189713977377/1584617491743907941)
 - 👻 `2026-12-19` [LivesOn, Not Living On: the afterlife bot that died first, and a promise to finish Tongo](https://bryansanders.com/hark-field-notes/liveson/)
