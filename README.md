@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://civictrackerapp.com">🏛️ Civic Tracker</a> ·
-  <a href="[https://hark.com](https://bryansanders.com/hark-field-notes/)">🐕 Hark</a> ·
+  <a href="https://bryansanders.com/hark-field-notes">🐕 Hark</a> ·
   <a href="https://turtleblockai.com">🐢 TurtleBlock AI</a> ·
   <a href="https://steamhamlet.com">🎭 STEAMHAMLET</a> ·
   <a href="https://salonities.bandcamp.com">📼 SALONITIES</a> ·
