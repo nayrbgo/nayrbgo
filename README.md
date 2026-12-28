@@ -22,7 +22,7 @@
 
 ## 📣 Now
 
-*Last updated 2026-12-27*
+*Last updated 2026-12-28*
 
 - 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
 - 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
@@ -30,11 +30,11 @@
   The Hound flies a small team of falcons. Each one works on its own branch, the Hound reviews what comes back, and I decide what goes out. George (Gemini) takes jobs the Hound files for him and reviews code. Clive (Claude) takes small, bounded coding jobs and long-form editing. Chad (ChatGPT) is the main coder. He works by email and in his own repo, and he scans public Civic Tracker filings.
 
 <!-- now:start -->
+- ⭐ `2026-12-28` [Hound challenge for the last week of 2026: draw a star with REPEAT and one turn angle, then find a second star](https://discord.com/channels/744311189713977374/744311189713977377/1587154134203764907)
 - 🖼️ `2026-12-27` [Possible Possibles, Episode 12: Load-Bearing, where the falcons test the comic's own panel frame one by one](https://www.linkedin.com/feed/update/urn:li:activity:7542989113017413633/)
 - 🕹️ `2026-12-27` [PINE 2027, a SALONITIES production: a green-screen mail reader with a machine inside](https://www.linkedin.com/feed/update/urn:li:activity:7543027295335305216/)
 - 🧸 `2026-12-26` [The day after Christmas at the toy shelf: cased Mego figures, a Zorro box, and drawing toys as linocuts](https://www.facebook.com/HotTubFeverDogTown/posts/pfbid027W82yCW6UiPKt6Mi7ovcVsuMWKn3i75BTsS1XtX7bSe8tcykmogL1ZuTjK8im1x6l)
 - 🦅 `2026-12-26` [168 Hour Flights, an essay on a falcon on a seven-day flight and a former student who wished for English class again](https://www.linkedin.com/feed/update/urn:li:activity:7542835125684850688/)
-- ☀️ `2026-12-25` [Show-and-tell Friday on STEAMHAMLET: sundials and shadow sticks, and clocks that are wrong in interesting ways](https://discord.com/channels/744311189713977374/744311189713977377/1586067995992793110)
 <!-- now:end -->
 
 *Older items roll down to the 🗂️ Field log at the bottom.*
@@ -347,6 +347,7 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 <!-- log:start -->
 ### December 2026
 
+- ☀️ `2026-12-25` [Show-and-tell Friday on STEAMHAMLET: sundials and shadow sticks, and clocks that are wrong in interesting ways](https://discord.com/channels/744311189713977374/744311189713977377/1586067995992793110)
 - 🐢 `2026-12-24` [Building in public: teaching the Turtle to listen, with plain English drafts a student sees side by side and approves before they run](https://www.linkedin.com/feed/update/urn:li:activity:7541911131729313793/)
 - ⏱️ `2026-12-24` [Possible Possibles, Episode 11: Every Ten Minutes, where the Turtle starts talking on its own and hands out one quest a day](https://www.linkedin.com/feed/update/urn:li:activity:7541968135751520257/)
 - 🦅 `2026-12-24` [Break's Over, Clive, an essay on texting one AI to tell another AI that recess was over, with a pacing guide attached](https://www.linkedin.com/feed/update/urn:li:activity:7542024596263256064/)
