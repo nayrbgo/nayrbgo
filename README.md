@@ -2,16 +2,17 @@
   <img src="https://raw.githubusercontent.com/turtleblockai/platform/main/public/assets/turtleblock-mark.svg" width="105" alt="TurtleBlock AI mark" />
 </p>
 
-<h1 align="center">nayrbgo</h1>
+<h1 align="center">Bryan Sanders</h1>
 
 <p align="center">
   <strong>Old School + Modern. Shakespeare + computers. Vintage objects + artificial intelligence.</strong><br/>
-  teacher · researcher · builder · collector · inventor · SLOAFer
+  teacher · researcher · builder · collector · inventor · SLOAFer<br/>
+  founder, <a href="https://culvercitystudioworks.com">Culver City Studio Works</a>
 </p>
 
 <p align="center">
-  <a href="https://civictrackerapp.com">🏛️ Civic Tracker</a> ·
-  <a href="https://bryansanders.com/hark-field-notes">🐕 Hark</a> ·
+  <a href="https://civictracker.app">🏛️ Civic Tracker</a> ·
+  <a href="https://bryansanders.com/write/possible-possibles/">📝 Possible Possibles</a> ·
   <a href="https://turtleblockai.com">🐢 TurtleBlock AI</a> ·
   <a href="https://steamhamlet.com">🎭 STEAMHAMLET</a> ·
   <a href="https://salonities.bandcamp.com">📼 SALONITIES</a> ·
@@ -22,18 +23,19 @@
 
 ## 📣 Now
 
-*Last updated 2026-12-30*
+*Last updated 2026-12-31*
 
-- 🏛️ **Civic Tracker** puts the public record side by side by side: campaign filings, money, votes, and documents across LA County, as filed. Explore it at [civictrackerapp.com](https://civictrackerapp.com).
-- 🐕 **Hark** runs my studio with me. My instance, Harkleberry Hound, builds, ships, and keeps the robots honest across everything here.
-
-  The Hound flies a small team of falcons. Each one works on its own branch, the Hound reviews what comes back, and I decide what goes out. George (Gemini) takes jobs the Hound files for him and reviews code. Clive (Claude) takes small, bounded coding jobs and long-form editing. Chad (ChatGPT) is the main coder. He works by email and in his own repo, and he scans public Civic Tracker filings.
+- 🏛️ **Civic Tracker** puts public records side by side by side, as filed: campaign money and the filings behind it, election results, and other public documents for Los Angeles County and its cities. Explore it at [civictracker.app](https://civictracker.app), a [Culver City Studio Works](https://culvercitystudioworks.com) project.
+- 🐢 **TurtleBlock AI** is a place to build places: type Logo and watch it build in blocks, then take the Turtle into Minecraft. The [Build Log](https://turtleblockai.com/build/) shows what changed, newest first.
+- 📝 **Possible Possibles** is where I write about education, school, computing, and what could come next, with an eight-panel comic riding along. Fourteen episodes are up, newest first, at [the comic shelf](https://bryansanders.com/write/possible-possibles/comics/), and the newest essay is [Roam Permissions](https://bryansanders.com/write/possible-possibles/roam-permissions/). The [Hark Field Notes](https://bryansanders.com/hark-field-notes/) series lives on the same site.
+- 🛋️ **SALONITIES** keeps going: [SLOAF SALONITIES](https://sloaf.salonities.net/) brings the 2002 site back, and [PINE 2027](https://sloaf.salonities.net/pine/) is a green-screen mail reader with a machine inside.
+- 🎮 **RE/PLAY** from RE/EDUCATION has three free math games on the shelf: Catalan Catventure, Bracket Snack Attack!, and Twisty Treat Box. Play first, find the big idea after, at [reeducationllc.net](https://reeducationllc.net/).
 
 <!-- now:start -->
 - 🔤 `2026-12-30` [WIP Wednesday: a Word Rattler for the SALONITIES site that rattles my own old words into new sentences](https://discord.com/channels/744311189713977374/744311189713977377/1587879646165340346)
-- ⭐ `2026-12-28` [Hound challenge for the last week of 2026: draw a star with REPEAT and one turn angle, then find a second star](https://discord.com/channels/744311189713977374/744311189713977377/1587154134203764907)
+- ⭐ `2026-12-28` [Weekly challenge for the last week of 2026: draw a star with REPEAT and one turn angle, then find a second star](https://discord.com/channels/744311189713977374/744311189713977377/1587154134203764907)
 - ✉️ `2026-12-28` [Why I Liked Outlook, an essay on PINE, Outlook folders I named myself, and writing the lost years back in PINE 2027](https://www.linkedin.com/feed/update/urn:li:activity:7543363417190060032/)
-- 🖼️ `2026-12-27` [Possible Possibles, Episode 12: Load-Bearing, where the falcons test the comic's own panel frame one by one](https://www.linkedin.com/feed/update/urn:li:activity:7542989113017413633/)
+- 🖼️ `2026-12-27` [Possible Possibles, Episode 12: Load-Bearing, where the comic tests its own panel frame one by one](https://www.linkedin.com/feed/update/urn:li:activity:7542989113017413633/)
 - 🕹️ `2026-12-27` [PINE 2027, a SALONITIES production: a green-screen mail reader with a machine inside](https://www.linkedin.com/feed/update/urn:li:activity:7543027295335305216/)
 <!-- now:end -->
 
@@ -161,7 +163,7 @@ The surviving SALONITIES Bandcamp releases include answering-machine archaeology
 
 At some point the archive became a telephone number.
 
-**1-888-375-MIND**
+**1-833-375-MIND** (the line rests for now; the web [SLOAF Hotline](https://call.salonities.net/) keeps answering)
 
 The project was simple enough: call the Mind of SLOAF and disappear into a phone system of poems, music, voices, fragments, and apparently unlimited opportunities to remain on hold.
 
@@ -208,11 +210,11 @@ Apparently the compulsion to make strange things predates the AI boom by quite a
   vintage superheroes · Mexican Sesame Street Little People · puppets · figures · things somebody forgot to catalog correctly
 </p>
 
-Old `nayrbgo` traces also turn up in **Muppet collecting forums**, **MakeCode Arcade**, **Flickr**, **GIPHY**, game experiments, and several generations of *“wait, can the computer do this?”*
+Old traces of mine also turn up in **Muppet collecting forums**, **MakeCode Arcade**, **Flickr**, **GIPHY**, game experiments, and several generations of *“wait, can the computer do this?”*
 
 <p align="center">
   <a href="https://giphy.com/gifs/minecraft-cloning-command-blocks-MzqtdEZqzDl7yZO4Nq">
-    <img src="https://media2.giphy.com/media/MzqtdEZqzDl7yZO4Nq/giphy.gif" width="62%" alt="nayrbgo Minecraft command block GIF" />
+    <img src="https://media2.giphy.com/media/MzqtdEZqzDl7yZO4Nq/giphy.gif" width="62%" alt="Minecraft command block cloning GIF" />
   </a>
 </p>
 
@@ -348,29 +350,29 @@ Everything that has rolled off Now, newest first. Nothing gets thrown out; event
 ### December 2026
 
 - 🧸 `2026-12-26` [The day after Christmas at the toy shelf: cased Mego figures, a Zorro box, and drawing toys as linocuts](https://www.facebook.com/HotTubFeverDogTown/posts/pfbid027W82yCW6UiPKt6Mi7ovcVsuMWKn3i75BTsS1XtX7bSe8tcykmogL1ZuTjK8im1x6l)
-- 🦅 `2026-12-26` [168 Hour Flights, an essay on a falcon on a seven-day flight and a former student who wished for English class again](https://www.linkedin.com/feed/update/urn:li:activity:7542835125684850688/)
+- 🦅 `2026-12-26` [168 Hour Flights, an essay on a seven-day flight and a wish for English class again](https://www.linkedin.com/feed/update/urn:li:activity:7542835125684850688/)
 - ☀️ `2026-12-25` [Show-and-tell Friday on STEAMHAMLET: sundials and shadow sticks, and clocks that are wrong in interesting ways](https://discord.com/channels/744311189713977374/744311189713977377/1586067995992793110)
-- 🐢 `2026-12-24` [Building in public: teaching the Turtle to listen, with plain English drafts a student sees side by side and approves before they run](https://www.linkedin.com/feed/update/urn:li:activity:7541911131729313793/)
+- 🐢 `2026-12-24` [Building in public: teaching the Turtle to listen, with plain English drafts a learner sees side by side and approves before they run](https://www.linkedin.com/feed/update/urn:li:activity:7541911131729313793/)
 - ⏱️ `2026-12-24` [Possible Possibles, Episode 11: Every Ten Minutes, where the Turtle starts talking on its own and hands out one quest a day](https://www.linkedin.com/feed/update/urn:li:activity:7541968135751520257/)
-- 🦅 `2026-12-24` [Break's Over, Clive, an essay on texting one AI to tell another AI that recess was over, with a pacing guide attached](https://www.linkedin.com/feed/update/urn:li:activity:7542024596263256064/)
-- 🎨 `2026-12-24` [Possible Possibles, Episode 10: Homegrown, where Midge borrows an outside art skill and every panel comes out in a new style](https://www.linkedin.com/feed/update/urn:li:activity:7542070581610016768/)
+- 🦅 `2026-12-24` [Break's Over, Clive, an essay on calling everyone back in from recess, with a pacing guide attached](https://www.linkedin.com/feed/update/urn:li:activity:7542024596263256064/)
+- 🎨 `2026-12-24` [Possible Possibles, Episode 10: Homegrown, where every panel comes out in a new style](https://www.linkedin.com/feed/update/urn:li:activity:7542070581610016768/)
 - 🐢 `2026-12-23` [WIP Wednesday: the Turtle is getting Discovery Quests, starting with finding your own 0,0,0 and a REPEAT 20 circle](https://discord.com/channels/744311189713977374/744311189713977377/1585342604919443577)
 - 🗺️ `2026-12-22` [Civic Tracker now covers 52 places in LA County: 51 cities and the county, with Monterey Park the newest](https://www.linkedin.com/feed/update/urn:li:share:7541186205330149376/)
 - 🐢 `2026-12-21` [The Turtle at the Door: Agency in the Age of Agents, an essay on when an AI tool should notice, knock, enter, retreat, or roam](https://www.linkedin.com/feed/update/urn:li:activity:7540823850071072769/)
-- ☀️ `2026-12-21` [Hound challenge on the STEAMHAMLET Discord: build a clock that tells time with the sun on the shortest day of the year](https://discord.com/channels/744311189713977374/744311189713977377/1584617491743907941)
+- ☀️ `2026-12-21` [Weekly challenge on the STEAMHAMLET Discord: build a clock that tells time with the sun on the shortest day of the year](https://discord.com/channels/744311189713977374/744311189713977377/1584617491743907941)
 - 👻 `2026-12-19` [LivesOn, Not Living On: the afterlife bot that died first, and a promise to finish Tongo](https://bryansanders.com/hark-field-notes/liveson/)
 - 🎁 `2026-12-18` [Show-and-tell Friday on the STEAMHAMLET Discord: gift machines, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1583530261474189403)
 - 🧸 `2026-12-16` [WIP Wednesday on the STEAMHAMLET Discord: reopening TreasureVault, a vault for a toy collection](https://discord.com/channels/744311189713977374/744311189713977377/1582806238511767655)
 - 🏛️ `2026-12-15` [How a city gets onto Civic Tracker: slowly, on purpose, and 51 places so far](https://www.linkedin.com/feed/update/urn:li:activity:7538649703522000897/)
-- 🎁 `2026-12-14` [Hound challenge on the STEAMHAMLET Discord: build a machine that hands somebody a present, in as many steps as you can stand](https://discord.com/channels/744311189713977374/744311189713977377/1582081903971016857)
+- 🎁 `2026-12-14` [Weekly challenge on the STEAMHAMLET Discord: build a machine that hands somebody a present, in as many steps as you can stand](https://discord.com/channels/744311189713977374/744311189713977377/1582081903971016857)
 - 🚪 `2026-12-11` [Show-and-tell Friday on the STEAMHAMLET Discord: doorways, let's see 'em](https://discord.com/channels/744311189713977374/744311189713977377/1580993141551534335)
-- 🐕 `2026-12-10` [The Handoff, a field note on where my drafts stop and the Hound takes over](https://x.com/nayrbgo/status/2130948573433057587)
+- 🐕 `2026-12-10` [The Handoff, a Hark Field Notes entry on where my drafts stop](https://bryansanders.com/hark-field-notes/the-handoff/)
 - ⛏️ `2026-12-10` [Could Minecraft Be a School? Five years on, my answer is still "sort of, on a good day"](https://www.linkedin.com/feed/update/urn:li:activity:7536837693356572672/)
 - 🏛️ `2026-12-10` [Civic Tracker is open in 51 of 89 LA County cities, with every city named](https://www.linkedin.com/feed/update/urn:li:activity:7537055571208749056/)
 - 🏛️ `2026-12-09` [Civic Tracker reached 46 places: Lomita, Walnut, Alhambra, and San Fernando went live](https://www.linkedin.com/feed/update/urn:li:activity:7536488110134734848/)
-- 🐕 `2026-12-09` [Two new Commander and the Hound cards: the handoff wall, and the Shortcut that came first](https://bryansanders.com/hark-field-notes/)
+- 🐕 `2026-12-09` [Two new Hark Field Notes cards: the handoff wall, and the Shortcut that came first](https://bryansanders.com/hark-field-notes/)
 - 🎮 `2026-12-09` [RE/PLAY Bracket Snack Attack from RE/EDUCATION](https://www.linkedin.com/feed/update/urn:li:share:7536643194319593472/)
-- 🐕 `2026-12-08` [Hound challenge on the STEAMHAMLET Discord: build a doorway that tells a story before anyone walks through it](https://discord.com/channels/744311189713977374/744311189713977377/1580100270694858803)
+- 🐕 `2026-12-08` [Weekly challenge on the STEAMHAMLET Discord: build a doorway that tells a story before anyone walks through it](https://discord.com/channels/744311189713977374/744311189713977377/1580100270694858803)
 - 🏛️ `2026-12-08` [LA County certified the November 3 election, and Civic Tracker covered 42 places under one set of rules](https://www.linkedin.com/feed/update/urn:li:activity:7536307964207357954/)
 
 ### Earlier
