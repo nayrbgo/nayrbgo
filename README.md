@@ -26,7 +26,6 @@
 *Last updated 2026-12-31*
 
 - 🏛️ **Civic Tracker** puts public records side by side by side, as filed: campaign money and the filings behind it, election results, and other public documents for Los Angeles County and its cities. Explore it at [civictracker.app](https://civictracker.app), a [Culver City Studio Works](https://culvercitystudioworks.com) project.
-  [OPTIONAL: Next up in 2027: more of Southern California, under the same rules.]
 - 🐢 **TurtleBlock AI** is a place to build places: type Logo and watch it build in blocks, then take the Turtle into Minecraft. The [Build Log](https://turtleblockai.com/build/) shows what changed, newest first.
 - 📝 **Possible Possibles** is where I write about education, school, computing, and what could come next, with an eight-panel comic riding along. Fourteen episodes are up, newest first, at [the comic shelf](https://bryansanders.com/write/possible-possibles/comics/), and the newest essay is [Roam Permissions](https://bryansanders.com/write/possible-possibles/roam-permissions/). The [Hark Field Notes](https://bryansanders.com/hark-field-notes/) series lives on the same site.
 - 🛋️ **SALONITIES** keeps going: [SLOAF SALONITIES](https://sloaf.salonities.net/) brings the 2002 site back, and [PINE 2027](https://sloaf.salonities.net/pine/) is a green-screen mail reader with a machine inside.
@@ -164,7 +163,7 @@ The surviving SALONITIES Bandcamp releases include answering-machine archaeology
 
 At some point the archive became a telephone number.
 
-**1-888-375-MIND**
+**1-833-375-MIND** (the line rests for now; the web [SLOAF Hotline](https://call.salonities.net/) keeps answering)
 
 The project was simple enough: call the Mind of SLOAF and disappear into a phone system of poems, music, voices, fragments, and apparently unlimited opportunities to remain on hold.
 
