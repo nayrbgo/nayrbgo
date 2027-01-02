@@ -163,8 +163,6 @@ The surviving SALONITIES Bandcamp releases include answering-machine archaeology
 
 At some point the archive became a telephone number.
 
-**1-833-375-MIND** (the line rests for now; the web [SLOAF Hotline](https://call.salonities.net/) keeps answering)
-
 The project was simple enough: call the Mind of SLOAF and disappear into a phone system of poems, music, voices, fragments, and apparently unlimited opportunities to remain on hold.
 
 A visitor could encounter the work without being told what it was supposed to mean.
